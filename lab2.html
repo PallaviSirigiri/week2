@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lab 2 - CSS Box Model</title>
+
+    <style>
+
+        /* General styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        h2 {
+            color: #e65100;
+        }
+
+
+        /* Exercise 1: Three adjacent divs */
+        .box {
+            width: 150px;
+            height: 100px;
+            text-align: center;
+            padding: 20px;
+            margin: 10px;
+            border: 3px solid;
+        }
+
+        .box1 {
+            border-color: red;
+            background-color: lightpink;
+        }
+
+        .box2 {
+            border-color: green;
+            background-color: lightgreen;
+        }
+
+        .box3 {
+            border-color: blue;
+            background-color: lightblue;
+        }
+
+
+        /* Exercise 2: Padding and margin */
+        .spacing-box {
+            background-color: lightyellow;
+            border: 3px solid orange;
+            padding: 30px;
+            margin: 25px;
+        }
+
+
+        /* Exercise 3: Display properties */
+
+        /* Block elements */
+        .block-box {
+            display: block;
+            background-color: lightcoral;
+            padding: 10px;
+            margin: 5px;
+        }
+
+        /* Inline elements */
+        .inline-box {
+            display: inline;
+            background-color: lightgreen;
+            padding: 10px;
+            margin: 5px;
+        }
+
+        /* Inline-block elements */
+        .inline-block-box {
+            display: inline-block;
+            background-color: lightblue;
+            width: 120px;
+            height: 80px;
+            padding: 10px;
+            margin: 5px;
+        }
+
+
+        /* Exercise 4: Border radius */
+        .rounded-box {
+            background-color: peachpuff;
+            border: 3px solid chocolate;
+            padding: 25px;
+            border-radius: 20px;
+            width: 200px;
+            text-align: center;
+        }
+
+
+        /* Exercise 5: Box sizing */
+
+        .content-box {
+            box-sizing: content-box;
+            width: 200px;
+            padding: 20px;
+            border: 5px solid red;
+            background-color: lightpink;
+            margin-bottom: 15px;
+        }
+
+        .border-box {
+            box-sizing: border-box;
+            width: 200px;
+            padding: 20px;
+            border: 5px solid green;
+            background-color: lightgreen;
+            margin-bottom: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Box Model & Layout Fundamentals</h1>
+
+
+    <!-- Exercise 1: Three adjacent divs -->
+    <h2>Exercise 1: Three Boxes</h2>
+
+    <div style="display: inline-block;">
+        <div class="box box1">Box 1</div>
+    </div>
+
+    <div style="display: inline-block;">
+        <div class="box box2">Box 2</div>
+    </div>
+
+    <div style="display: inline-block;">
+        <div class="box box3">Box 3</div>
+    </div>
+
+
+    <!-- Exercise 2: Padding and margin -->
+    <h2>Exercise 2: Padding and Margin</h2>
+
+    <div class="spacing-box">
+        This box demonstrates padding and margin.
+    </div>
+
+
+    <!-- Exercise 3: Display properties -->
+    <h2>Exercise 3: Display Properties</h2>
+
+    <h3>Display: Block</h3>
+
+    <div class="block-box">Block 1</div>
+    <div class="block-box">Block 2</div>
+
+    <h3>Display: Inline</h3>
+
+    <div class="inline-box">Inline 1</div>
+    <div class="inline-box">Inline 2</div>
+
+    <h3>Display: Inline-block</h3>
+
+    <div class="inline-block-box">Inline Block 1</div>
+    <div class="inline-block-box">Inline Block 2</div>
+    <div class="inline-block-box">Inline Block 3</div>
+
+
+    <!-- Exercise 4: Border radius -->
+    <h2>Exercise 4: Rounded Corners</h2>
+
+    <div class="rounded-box">
+        Rounded Corner Box
+    </div>
+
+
+    <!-- Exercise 5: Box sizing -->
+    <h2>Exercise 5: Box Sizing</h2>
+
+    <h3>Content-box</h3>
+
+    <div class="content-box">
+        Content-box: Width = 200px
+    </div>
+
+    <h3>Border-box</h3>
+
+    <div class="border-box">
+        Border-box: Width = 200px
+    </div>
+
+</body>
+</html>
