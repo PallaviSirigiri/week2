@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lab 5 - CSS Transitions & Animations</title>
+
+    <style>
+
+        /* General styling */
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            color: #7030d8;
+        }
+
+
+        /* Exercise 1: CSS Transition */
+
+        .transition-button {
+            background-color: purple;
+            color: white;
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+
+            /* Smooth background color change */
+            transition: background-color 0.3s;
+        }
+
+        .transition-button:hover {
+            background-color: orange;
+        }
+
+
+        /* Exercise 2: CSS Animation */
+
+        .animated-box {
+            width: 100px;
+            height: 100px;
+            background-color: #7030d8;
+            margin: 60px auto;
+
+            animation: rotate 4s linear infinite;
+        }
+
+        /* Keyframes animation */
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Exercise 1: Transition -->
+    <h1>CSS Transitions & Animations</h1>
+
+    <button class="transition-button">
+        Hover Over Me
+    </button>
+
+
+    <!-- Exercise 2: Animation -->
+    <div class="animated-box"></div>
+
+</body>
+</html>
