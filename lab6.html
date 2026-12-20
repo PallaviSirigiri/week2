@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lab 6 - CSS Float Blog Layout</title>
+
+    <style>
+
+        /* General styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #dc2626;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #333;
+            text-align: center;
+        }
+
+        nav a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+        }
+
+        nav a:hover {
+            background-color: #dc2626;
+        }
+
+        /* Container */
+        .container {
+            margin: 25px;
+            overflow: auto;
+        }
+
+        /* Main content */
+        .main-content {
+            float: left;
+            width: 68%;
+            background-color: white;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .article {
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        .article h2 {
+            color: #dc2626;
+        }
+
+        .article a {
+            color: #dc2626;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            float: right;
+            width: 28%;
+            background-color: #ffe0e0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .sidebar h2 {
+            color: #b91c1c;
+        }
+
+        .sidebar ul {
+            padding-left: 20px;
+        }
+
+        .sidebar li {
+            margin-bottom: 8px;
+        }
+
+        .sidebar a {
+            color: #333;
+            text-decoration: none;
+        }
+
+        .sidebar a:hover {
+            color: #dc2626;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            clear: both;
+        }
+
+        /* Responsive layout */
+        @media (max-width: 600px) {
+
+            .main-content,
+            .sidebar {
+                float: none;
+                width: 100%;
+                margin-bottom: 20px;
+            }
+
+            nav a {
+                display: block;
+                padding: 10px;
+            }
+
+            .container {
+                margin: 10px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>My Technology Blog</h1>
+        <p>Explore Technology, Programming and Web Development</p>
+    </header>
+
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#articles">Articles</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+
+    <!-- MAIN LAYOUT -->
+    <div class="container">
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="main-content" id="home">
+
+            <h2>Latest Blog Articles</h2>
+
+            <div class="article" id="articles">
+
+                <h2>1. Introduction to Artificial Intelligence</h2>
+
+                <p>
+                    Artificial Intelligence (AI) is a branch of computer
+                    science that enables machines to perform tasks that
+                    normally require human intelligence.
+                </p>
+
+                <p>
+                    AI is widely used in healthcare, education,
+                    transportation and many other industries.
+                    Machine Learning and Deep Learning are important
+                    areas of Artificial Intelligence.
+                </p>
+
+                <a href="https://www.ibm.com/think/topics/artificial-intelligence">
+                    Read More
+                </a>
+
+            </div>
+
+
+            <div class="article">
+
+                <h2>2. Importance of Web Development</h2>
+
+                <p>
+                    Web development is the process of creating websites
+                    and web applications. It includes frontend and
+                    backend development.
+                </p>
+
+                <p>
+                    HTML provides the structure of a webpage,
+                    CSS controls its appearance, and JavaScript
+                    adds interactivity.
+                </p>
+
+                <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development">
+                    Read More
+                </a>
+
+            </div>
+
+
+            <div class="article">
+
+                <h2>3. Getting Started with Python</h2>
+
+                <p>
+                    Python is a popular programming language known
+                    for its simple syntax and readability.
+                </p>
+
+                <p>
+                    It is used in Artificial Intelligence,
+                    Data Science, Web Development, Automation
+                    and Software Development.
+                </p>
+
+                <a href="https://www.python.org/about/gettingstarted/">
+                    Read More
+                </a>
+
+            </div>
+
+
+            <div class="article">
+
+                <h2>4. Why Learn Data Structures and Algorithms?</h2>
+
+                <p>
+                    Data Structures and Algorithms help programmers
+                    solve complex problems efficiently.
+                </p>
+
+                <p>
+                    Arrays, linked lists, stacks, queues, trees
+                    and graphs are commonly used data structures.
+                    Learning DSA improves problem-solving skills.
+                </p>
+
+                <a href="https://www.geeksforgeeks.org/dsa/dsa-tutorial-learn-data-structures-and-algorithms/">
+                    Read More
+                </a>
+
+            </div>
+
+        </main>
+
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2>About Me</h2>
+
+            <p>
+                Welcome to my technology blog!
+                This blog shares useful information
+                about programming, computer science
+                and the latest technologies.
+            </p>
+
+
+            <hr>
+
+            <h2 id="categories">Categories</h2>
+
+            <ul>
+                <li><a href="#articles">Artificial Intelligence</a></li>
+                <li><a href="#articles">Web Development</a></li>
+                <li><a href="#articles">Python Programming</a></li>
+                <li><a href="#articles">Data Structures</a></li>
+                <li><a href="#articles">Technology</a></li>
+            </ul>
+
+
+            <hr>
+
+            <h2>Recent Posts</h2>
+
+            <ul>
+                <li><a href="#articles">Introduction to AI</a></li>
+                <li><a href="#articles">Web Development Basics</a></li>
+                <li><a href="#articles">Learning Python</a></li>
+                <li><a href="#articles">Importance of DSA</a></li>
+            </ul>
+
+
+            <hr>
+
+            <h2>Contact</h2>
+
+            <p id="contact">
+                Email: example@gmail.com
+            </p>
+
+            <p>
+                Follow this blog for more
+                interesting technology articles.
+            </p>
+
+        </aside>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer id="about">
+
+      
+
+        <p>
+            Designed using HTML and CSS Floats.
+        </p>
+
+    </footer>
+
+</body>
+</html>
